@@ -17,6 +17,9 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Temporary project files
+backend/package.json.tmp
+
 # Operating system files
 .DS_Store
 Thumbs.db
